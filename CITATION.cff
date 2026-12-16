@@ -10,7 +10,7 @@ authors:
     website: "https://arsentev.ai"
 version: "1.0.0"
 date-released: "2026-12-17"
-doi: "10.5281/zenodo.DOI_PLACEHOLDER"
+doi: "10.5281/zenodo.25308942"
 license: Apache-2.0
 repository-code: "https://github.com/arsentev-ai/wav2vec2-large-robust-alternative-age-gender"
 url: "https://huggingface.co/arsentev-ai/wav2vec2-large-robust-alternative-age-gender"
