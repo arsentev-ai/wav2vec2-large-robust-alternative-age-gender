@@ -1,0 +1,14 @@
+wav2vec2-large-robust-alternative-age-gender
+Copyright 2026 Evgenii Arsentev
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It is a fine-tuned version of facebook/wav2vec2-large-robust
+(https://huggingface.co/facebook/wav2vec2-large-robust), licensed under the Apache License, Version 2.0.
+
+Training data: Common Voice 17.0, English (Mozilla Foundation), released under CC0 1.0.
+Evaluation data (not redistributed): VCTK (CC BY 4.0) and LibriSpeech (CC BY 4.0).
+
+The model architecture and output format follow audeering/wav2vec2-large-robust-24-ft-age-gender so that this
+model can be used as a drop-in replacement. This is an independent model: no audeering weights, outputs or data
+were used, and it is not affiliated with or endorsed by audeering.

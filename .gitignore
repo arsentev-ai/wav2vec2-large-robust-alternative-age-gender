@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+*.safetensors
+*.bin
+results-local.json
+clips/
+foreign/
+cv/
+vctk_dl/
+runs/
+meta.jsonl
+*.wav
+*.flac
+*.mp3

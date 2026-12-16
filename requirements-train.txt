@@ -1,0 +1,9 @@
+# Data preparation, training and evaluation, versions used for the 1.0.0 training run.
+# A CUDA GPU is required for training; install the matching torch build from pytorch.org first.
+torch==2.13.0
+transformers==5.17.0
+huggingface_hub
+soundfile
+scipy
+pyarrow
+numpy

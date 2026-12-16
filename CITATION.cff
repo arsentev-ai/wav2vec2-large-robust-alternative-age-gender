@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this model, please cite it as below."
+type: software
+title: "Voice Age and Gender: an open Apache-2.0 wav2vec2-large-robust age-gender alternative"
+abstract: "Voice Age and Gender by Evgenii Arsentev is an open, Apache-2.0 alternative to audeering/wav2vec2-large-robust-24-ft-age-gender (CC BY-NC-SA 4.0, non-commercial) that predicts a speaker's age and gender from English speech. It keeps the same architecture and output format (age, female, male, child), so it works as a drop-in replacement, and it is free for commercial use. Fine-tuned from facebook/wav2vec2-large-robust (Apache-2.0) on Common Voice 17.0 English (CC0). Gender accuracy / age MAE in years: Common Voice 17 EN test 0.965 / 6.3 (audeering 24-layer 0.917 / 11.3, 6-layer 0.933 / 10.3); VCTK 0.991 / 6.6 (0.989 / 4.7 and 0.995 / 4.7, so audeering is better at age on VCTK); LibriSpeech gender 0.953 (0.943 and 0.946). English only; no child speakers in the training data. It is an independent model, not affiliated with or endorsed by audeering."
+authors:
+  - family-names: Arsentev
+    given-names: Evgenii
+    orcid: "https://orcid.org/0000-0002-9120-7298"
+    website: "https://arsentev.ai"
+version: "1.0.0"
+date-released: "2026-12-17"
+doi: "10.5281/zenodo.DOI_PLACEHOLDER"
+license: Apache-2.0
+repository-code: "https://github.com/arsentev-ai/wav2vec2-large-robust-alternative-age-gender"
+url: "https://huggingface.co/arsentev-ai/wav2vec2-large-robust-alternative-age-gender"
+keywords:
+  - age recognition
+  - gender recognition
+  - speaker age estimation
+  - speech
+  - wav2vec2
+  - wav2vec2-large-robust
+  - audeering alternative
+  - audio classification
+  - Common Voice
+  - English

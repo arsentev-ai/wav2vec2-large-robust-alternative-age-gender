@@ -1,0 +1,37 @@
+{
+  "model": "arsentev-ai/wav2vec2-large-robust-alternative-age-gender",
+  "version": "1.0.0",
+  "protocol": {
+    "sets": {
+      "cv17_en_test": {"name": "Common Voice 17 EN test", "clips": 2463, "labels": "gender, age decade", "note": "test speakers never seen in training; this model was trained on Common Voice 17 EN train"},
+      "vctk": {"name": "VCTK", "clips": 2180, "labels": "gender, exact age", "note": "independent; up to 20 clips per speaker"},
+      "librispeech": {"name": "LibriSpeech test-clean + test-other", "clips": 1460, "labels": "gender", "note": "independent; up to 20 clips per speaker"}
+    },
+    "gender_metric": "accuracy, female vs male (argmax over the first two outputs)",
+    "age_metric": "mean absolute error in years (output x 100); Common Voice ages are decade midpoints (teens 16, twenties 25, thirties 35, ...)",
+    "audio": "mono, 16 kHz, first 10 seconds of each clip, zero-mean unit-variance normalisation",
+    "script": "evaluate.py, same script and clips for every model"
+  },
+  "models": {
+    "arsentev-ai/wav2vec2-large-robust-alternative-age-gender": {
+      "license": "Apache-2.0", "commercial_use": true, "layers": 24,
+      "cv17_en_test": {"gender_acc": 0.9651, "gender_uar": 0.9534, "age_mae": 6.27, "decade_acc": 0.5298},
+      "vctk": {"gender_acc": 0.9913, "gender_uar": 0.9913, "age_mae": 6.63},
+      "librispeech": {"gender_acc": 0.9534, "gender_uar": 0.9531}
+    },
+    "audeering/wav2vec2-large-robust-24-ft-age-gender": {
+      "license": "CC BY-NC-SA 4.0", "commercial_use": false, "layers": 24,
+      "cv17_en_test": {"gender_acc": 0.9168, "gender_uar": 0.9323, "age_mae": 11.25, "decade_acc": 0.3037},
+      "vctk": {"gender_acc": 0.989, "gender_uar": 0.9871, "age_mae": 4.67},
+      "librispeech": {"gender_acc": 0.9425, "gender_uar": 0.9417}
+    },
+    "audeering/wav2vec2-large-robust-6-ft-age-gender": {
+      "license": "CC BY-NC-SA 4.0", "commercial_use": false, "layers": 6,
+      "cv17_en_test": {"gender_acc": 0.933, "gender_uar": 0.9322, "age_mae": 10.25, "decade_acc": 0.3329},
+      "vctk": {"gender_acc": 0.995, "gender_uar": 0.9942, "age_mae": 4.67},
+      "librispeech": {"gender_acc": 0.9459, "gender_uar": 0.9453}
+    }
+  },
+  "training_exam": {"held_out": "5% of Common Voice train speakers", "best_round": 4, "gender_uar": 0.9574, "age_mae": 5.69},
+  "weights_sha256": "291930506539f72e4a89bdda722113ae702d5f246eb19b61d4db33feb93c9590"
+}
